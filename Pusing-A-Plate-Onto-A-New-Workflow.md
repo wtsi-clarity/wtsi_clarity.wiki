@@ -27,7 +27,10 @@ A step is unique within a protocol, and a protocol is unique within a workflow. 
 
 To assign artifacts to a new workflow, the EPP uses the `route/artifacts` API endpoint (See [Genologics documentation](http://genologics.com/files/permanent/API/latest/rest.version.route.artifacts.html)). To use this endpoint, a workflow ID is needed (which is looked up by name from the ***new_wf*** parameter). If the ***new_protocol*** and ***new_step*** parameters are also set, it will look up the id of a stage instead.
 
-An error will be thrown:
+An error will occur:
 * If you include the ***new_protocol*** parameter but not the ***new_step*** parameter
 * If you include the ***new_step*** parameter but not the ***new_protocol*** parameter
+* If either of ***new_wf***, ***new_protocol***, or ***new_step*** can not be found
+* If you specify step that is not within the given protocol
+* If you specify a protocol that is not within the given workflow
 
