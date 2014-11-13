@@ -8,7 +8,7 @@ Information can also be obtained using the [search parameters on the artifacts e
 
 The [wtsi_clarity::util::clarity_query](https://github.com/wtsi-clarity/wtsi_clarity/blob/devel/src/perl/lib/wtsi_clarity/util/clarity_query.pm) module, enables the search of artifacts, derived from a particular sample, that has a particular UDF set on it. An example search query for Fluidigm call rate on sample 1234 would look like so:
 
-http://www.claritybase.com/api/v2/artifacts?type=analyte&samplelimsid=1234&udf.WTSI Fluidigm Call Rate (SM).min=0
+http://www.claritybase.com/api/v2/artifacts?type=analyte&samplelimsid=1234&udf.WTSIFluidigmCallRate(SM).min=0
 
 This is how the QC report retrieves the necessary information.
 
