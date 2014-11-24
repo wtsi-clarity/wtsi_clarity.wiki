@@ -1,3 +1,38 @@
+## Sample
+
+| Field                      | Clarity Model | Clarity Field                  | UDF? | Status             |
+|----------------------------|---------------|--------------------------------|------|--------------------|
+| uuid                       | Sample        | name                           | No   | :white_check_mark: |
+| id                         | Sample        | limsid                         | No   | :white_check_mark: |
+| name                       | Sample        | name                           | Yes  | :white_check_mark: |
+| reference_genome           | Sample        | Reference Genome               | Yes  | :white_check_mark: |
+| organism                   | Sample        | WTSI Organism                  | Yes  | :white_check_mark: |
+| consent_withdrawn          |               |                                |      | :x:                |
+| accession_number           |               |                                |      | :question:         |
+| common_name                | Sample        | WTSI Supplier Sample Name (SM) | Yes  | :white_check_mark: |
+| description                |               |                                |      | :x:                |
+| taxon_id                   | Sample        | WTSI Taxon ID                  | Yes  | :white_check_mark: |
+| father                     |               |                                |      | :x:                |
+| mother                     |               |                                |      | :x:                |
+| replicate                  |               |                                |      | :question:         |
+| ethnicity                  |               |                                |      | :x:                |
+| gender                     | Sample        | WTSI Supplier Gender - (SM)    | Yes  | :white_check_mark: |
+| cohort                     |               |                                |      | :x:                |
+| country_of_origin          |               |                                |      | :x:                |
+| geographical_region        |               |                                |      | :x:                |
+| updated_at                 |               |                                |      | :x:                |
+| created_at                 |               |                                |      | :x:                |
+| deleted_at                 |               |                                |      | :x:                |
+| sanger_sample_id           |               |                                |      | :x:                |
+| control                    | Sample        | Control?                       | Yes  | :white_check_mark: |
+| empty_supplier_sample_name |               |                                |      | :x:                |
+| supplier_name              | Sample        | WTSI Supplier                  | Yes  | :white_check_mark: |
+| public_name                |               | WTSI Supplier Sample Name (SM) | Yes  | :white_check_mark: |
+| sample_visibility          |               |                                |      | :x:                |
+| strain                     |               |                                |      | :x:                |
+| updated_by_manifest        |               |                                |      | :x:                |
+| donor_id                   | Sample        | WTSI Donor ID                  | Yes  | :x:                |
+
 ## Study
 
 | Field                          | Clarity Model | Clarity Field                                                                  | UDF? | Status     |
