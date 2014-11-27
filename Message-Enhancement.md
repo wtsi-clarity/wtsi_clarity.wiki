@@ -31,7 +31,7 @@
 | sample_visibility          |               |                                |      | :x:                |
 | strain                     |               |                                |      | :x:                |
 | updated_by_manifest        |               |                                |      | :x:                |
-| donor_id                   | Sample        | WTSI Donor ID                  | Yes  | :x:                |
+| donor_id                   | Sample        | WTSI Donor ID                  | Yes  | :white_check_mark: |
 
 ## Study
 
