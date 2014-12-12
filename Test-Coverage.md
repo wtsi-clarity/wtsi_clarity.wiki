@@ -1,0 +1,7 @@
+In the `after_success` hook of the [.travis.yml config file](https://github.com/wtsi-clarity/wtsi_clarity/blob/devel/.travis.yml) is a bash script named [push_test_coverage_to_github.sh](https://github.com/wtsi-clarity/wtsi_clarity/blob/devel/scripts/push_test_coverage_to_github.sh). 
+
+This script will run `./Build testcover` if the `$TRAVIS_PULL_REQUEST` environment variable is not set to `false`. If it is not set to `false` it is set as the Pull Request number that triggered the build. (Note that [Devel::Cover](http://search.cpan.org/~pjcj/Devel-Cover-1.17/lib/Devel/Cover.pm) is installed in the `before_install` hook via cpanm. This module is necessary to run the `testcover` action).
+
+After test coverage has run, the [gh-pages branch](https://github.com/wtsi-clarity/wtsi_clarity/tree/gh-pages) is cloned and the coverage results are added to its results directory (these results are a comprehensive directory of .html files describing test coverage). A small note is added to the [index page](https://github.com/wtsi-clarity/wtsi_clarity/blob/gh-pages/index.html) with a link to the pull request, the specific commit, and the result files. This is then committed and pushed back to Github.
+
+The index of results can be found at http://wtsi-clarity.github.io/wtsi_clarity.
