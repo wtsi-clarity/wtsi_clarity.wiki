@@ -44,7 +44,7 @@
 | ethically_approved             |               |                                                                                |      | :x:       |
 | faculty_sponsored              |               |                                                                                |      | :x:       |
 | state                          | Project       | WTSI Project State                                                             | Yes  | :white_check_mark:       |
-| study_type                     | Project       | WTSI Project State                                                             | Yes  | :white_check_mark:       |
+| study_type                     | Project       | WTSI Type                                                             | Yes  | :white_check_mark:       |
 | abstract                       | Project       | WTSI Project Abstract                                                          | Yes  | :white_check_mark:       |
 | abbreviation                   | Project       | WTSI Project Abbreviation                                                      | Yes  | :white_check_mark:       |
 | accession_number               | Project       | WTSI Accession Number                                                          | Yes  | :white_check_mark:       |
