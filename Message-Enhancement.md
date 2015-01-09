@@ -69,3 +69,21 @@
 | remove_x_and_autosomes         | Project       | WTSI Does the study require the removal of X-chromosome and autosome sequence? | Yes  | :white_check_mark:       |
 | separate_y_chromosome_data     | Project       | WTSI Does the study require the removal of Y-chromosome and autosome sequence? | Yes  | :white_check_mark:       |
 | aligned                        |               |                                                                                |      | :x:       |
+
+## Fluidigm Plate
+
+| Field               | Clarity Model | Clarity Field          | UDF? | Status             |
+|---------------------|---------------|------------------------|------|--------------------|
+| id_flgen_plate_tmp  |               |                        |      |                    |
+| id_sample_tmp       | Sample        | limsid                 | No   | :white_check_mark: |
+| is_study_tmp        | Study         | limsid                 | No   | :white_check_mark: |
+| cost_code           | Project       | WTSI Project Cost Code | Yes  | :white_check_mark: |
+| id_lims             |               |                        |      | :white_check_mark: |
+| plate_barcode       |               |                        |      | :question:         |
+| plate_barcode_lims  |               |                        |      | :question:         |
+| plate_uuid_lims     |               |                        |      | :x:                |
+| id_flgen_plate_lims | Container     | limsid                 | No   | :white_check_mark: |
+| plate_size          | Container     | Can just work it out   | No   | :white_check_mark: |
+| plate_size_occupied | Container     | occupied-wells         | No   | :white_check_mark: |
+| well_label          |               |                        |      | :question:         |
+| qc_state            |               |                        |      | :question:         |
