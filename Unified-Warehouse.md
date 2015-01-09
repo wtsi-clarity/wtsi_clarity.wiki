@@ -1,3 +1,5 @@
+**Note**: For up to date schema visit [the Sanger Unified Warehouse repository](https://github.com/sanger/unified_warehouse/blob/next_release/db/structure.sql)
+
 All messages destined for the unified warehouse have the basic format (triangular brackets indicate bits that are substituted, the brackets themselves aren't in the final json):
 
     {
@@ -88,3 +90,23 @@ These are supplied within the study json: eg:
 
 
 Roles are manager, follower, owner, slf_manager, lab_manager
+
+## Fluidigm Plate
+
+| Field               | Alias | Required | Notes                                                  |
+|---------------------|-------|----------|--------------------------------------------------------|
+| id_flgen_plate_tmp  |       | No       | Internal to this database id, value can change         |
+| id_sample_tmp       |       | Yes      | Sample id, see "sample.id_sample_tmp"                  |
+| is_study_tmp        |       | Yes      | Study id, see "study.id_study_tmp"                     |
+| cost_code           |       | Yes      | Valid WTSI cost code                                   |
+| id_lims             |       | Yes      | LIM system identifier, e.g. CLARITY-GCLP               |
+| last_updated        |       | No       | Timestamp of last update                               |
+| recorded_at         |       | No       | Timestamp of warehouse update                          |
+| plate_barcode       |       | No       | Manufacturer (Fluidigm) chip barcode                   |
+| plate_barcode_lims  |       | Yes      | LIMS-specific plate barcode                            |
+| plate_uuid_lims     |       | No       | LIMS-specific plate uuid                               |
+| id_flgen_plate_lims |       | Yes      | LIMS-specific plate id                                 |
+| plate_size          |       | No       | Total number of wells on a plate                       |
+| plate_size_occupied |       | No       | Number of occupied wells on a plate                    |
+| well_label          |       | Yes      | Manufacturer well identifier within a plate, S001-S192 |
+| qc_state            |       | No       | QC state; 1 (pass), 0 (fail), NULL (not known)         |
