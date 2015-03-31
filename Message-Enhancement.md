@@ -87,3 +87,26 @@
 | plate_size_occupied | Container     | occupied-wells         | No   | :white_check_mark: |
 | well_label          |               |                        |      | :question:         |
 | qc_state            |               |                        |      | :question:         |
+
+## iSeq Flowcell
+
+| Field                      | Clarity Model | Clarity Field                  | UDF? | Status                                                                                                    |
+|----------------------------|---------------|--------------------------------|------|-----------------------------------------------------------------------------------------------------------|
+| flowcell_barcode           | Process       | Flow Cell ID                   | Yes  |                                                                                                           |
+| flowcell_id                | Container     | limsid                         | No   |                                                                                                           |
+| forward_read_length        | Sample        | Read Length                    | Yes  |                                                                                                           |
+| reverse_read_length        | Sample        | Read Length                    |      |                                                                                                           |
+| updated_at                 |               |                                |      |                                                                                                           |
+| entity_type                |               |                                |      | Either library_indexed or library_indexed_spike                                                           |
+| position                   |               |                                |      | :question:                                                                                                |
+| id_pool_lims               |               |                                |      | Last tube that contains pool                                                                              |
+| tag_index                  |               |                                |      | Hardcoded for spiked plex                                                                                 |
+| tag_sequence               |               |                                |      | Hardcoded for spiked plex                                                                                 |
+| pipeline_id_lims           |               |                                |      | Default to GCLP-CLARITY-ISC                                                                               |
+| bait_name                  | Sample        | WTSI Bait Library Name         |      |                                                                                                           |
+| requested_insert_size_from | Sample        | WTSI Requested Size Range From |      |                                                                                                           |
+| requested_insert_size_to   | Sample        | WTSI Requested Size Range To   |      |                                                                                                           |
+| sample_uuid                | Sample        | name                           |      |                                                                                                           |
+| study_uuid                 | Study         | name                           |      |                                                                                                           |
+| cost_code                  | Project       | WTSI Project Cost Code         |      |                                                                                                           |
+| entity_id_lims             |               |                                |      | The latest container barcode with the library before pooling for well barcode of the plate : well address |
