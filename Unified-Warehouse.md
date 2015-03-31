@@ -110,3 +110,38 @@ Roles are manager, follower, owner, slf_manager, lab_manager
 | plate_size_occupied |       | No       | Number of occupied wells on a plate                    |
 | well_label          |       | Yes      | Manufacturer well identifier within a plate, S001-S192 |
 | qc_state            |       | No       | QC state; 1 (pass), 0 (fail), NULL (not known)         |
+
+## Flowcell
+
+| Field                      | Alias | Required | Notes                                                                     |
+|----------------------------|-------|----------|---------------------------------------------------------------------------|
+| id_iseq_flowcell_tmp       |       |          |                                                                           |
+| last_updated               |       | Yes      | Timestamp of last update                                                  |
+| recorded_at                |       | Yes      | Timestamp of warehouse update                                             |
+| id_sample_tmp              |       | Yes      | Sample id                                                                 |
+| id_study_tmp               |       | No       | Study id                                                                  |
+| cost_code                  |       | No       | Valid WTSI cost code                                                      |
+| is_r_and_d                 |       |          | A boolean flag derived from cost code, flags RandD                        |
+| id_lims                    |       | Yes      | LIM system identifier e.g. CLARITY-GCLP, SEQSCAPE                         |
+| priority                   |       | No       |                                                                           |
+| manual_qc                  |       | No       | Manual QC decision, NULL for unknown                                      |
+| external_release           |       | No       | Defaults to manual qc value; can be changed by the user later             |
+| flowcell_barcode           |       | No       | Manufacturer flowcell barcode or other identifier                         |
+| id_flowcell_lims           |       | Yes      | LIMs-specific flowcell id, batch_id for Sequencescape                     |
+| position                   |       | Yes      | Flowcell lane number                                                      |
+| entity_type                |       | Yes      | Lane type: library_indexed, library_indexed_spike                         |
+| entity_id_lims             |       | Yes      | Most specific LIMs identifier associated with this lane or plex or spike  |
+| tag_index                  |       | No       | Tag index, NULL if lane is not a pool                                     |
+| tag_sequence               |       | No       | Tag sequence                                                              |
+| tag_set_id_lims            |       | No       | LIMs-specific identifier of the tag set                                   |
+| tag_set_name               |       | No       | WTSI-wide tag set name                                                    |
+| is_spiked                  |       | No       | Boolean flag indicating presence of a spike                               |
+| pipeline_id_lims           |       | No       | LIMs-specific pipeline identifier that unambiguously defines library type |
+| bait_name                  |       | No       | WTSI-wide name that uniquely identifies a bait set                        |
+| requested_insert_size_from |       | No       | Requested insert size min value                                           |
+| requested_insert_size_to   |       | No       | Requested insert size max value                                           |
+| forward_read_length        |       | No       | Requested forward read length, bp                                         |
+| reverse_read_length        |       | No       | Requested reverse read length, bp                                         |
+| id_pool_lims               |       | Yes      | Most specific LIMs identifier associated with the pool                    |
+| legacy_library_id          |       | No       | Legacy library_id for backwards compatibility                             |
+| id_library_lims            |       | No       | Earliest LIMs identifier associated with library creation                 |
