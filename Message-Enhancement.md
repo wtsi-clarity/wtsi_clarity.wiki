@@ -9,7 +9,7 @@
 | organism                   | Sample        | WTSI Organism                  | Yes  | :white_check_mark: |
 | consent_withdrawn          |               |                                |      | :x:                |
 | accession_number           |               |                                |      | :question:         |
-| common_name                | Sample        | WTSI Supplier Sample Name (SM) | Yes  | :white_check_mark: |
+| common_name                | Sample        | WTSI Organism                  | Yes  | :white_check_mark: |
 | description                |               |                                |      | :x:                |
 | taxon_id                   | Sample        | WTSI Taxon ID                  | Yes  | :white_check_mark: |
 | father                     |               |                                |      | :x:                |
@@ -26,7 +26,7 @@
 | sanger_sample_id           |               |                                |      | :x:                |
 | control                    | Sample        | Control?                       | Yes  | :white_check_mark: |
 | empty_supplier_sample_name |               |                                |      | :x:                |
-| supplier_name              | Sample        | WTSI Supplier                  | Yes  | :white_check_mark: |
+| supplier_name              | Sample        | WTSI Supplier Sample Name (SM) | Yes  | :white_check_mark: |
 | public_name                |               | WTSI Supplier Sample Name (SM) | Yes  | :white_check_mark: |
 | sample_visibility          |               |                                |      | :x:                |
 | strain                     |               |                                |      | :x:                |
