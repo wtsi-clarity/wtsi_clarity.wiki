@@ -10,12 +10,12 @@ Finally, a checksum is created from these first 12 digits, and added on the end 
 
 Couldn't be any simpler!
 
-5260027157698
+**5260027157698**
 
-526   = Prefix turned to number
-27157 = Container ID
-69    = Checksum of unique ID generated from prefix and container ID
-8     = Barcode checksum
+- 526   = Prefix turned to number
+- 27157 = Container ID
+- 69    = Checksum of unique ID generated from prefix and container ID
+- 8     = Barcode checksum
 
 Example barcodes:
 
